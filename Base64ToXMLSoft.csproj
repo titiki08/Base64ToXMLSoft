@@ -12,4 +12,8 @@
     <PackageReference Include="DevExpress.Win.Navigation" Version="25.2.7" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="GUI\" />
+  </ItemGroup>
+
 </Project>

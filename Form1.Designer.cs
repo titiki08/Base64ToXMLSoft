@@ -57,6 +57,7 @@
             btnStart = new DevExpress.XtraEditors.SimpleButton();
             label1 = new Label();
             txtFilePath = new TextBox();
+            dataGridView1 = new DataGridView();
             ((System.ComponentModel.ISupportInitialize)groupControl1).BeginInit();
             groupControl1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)xtraTabControl1).BeginInit();
@@ -73,14 +74,15 @@
             xtraTabPage10.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)groupControl2).BeginInit();
             groupControl2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // groupControl1
             // 
             groupControl1.Controls.Add(xtraTabControl1);
-            groupControl1.Location = new Point(1063, 113);
+            groupControl1.Location = new Point(1001, 113);
             groupControl1.Name = "groupControl1";
-            groupControl1.Size = new Size(861, 858);
+            groupControl1.Size = new Size(911, 858);
             groupControl1.TabIndex = 0;
             groupControl1.Text = "Thông Tin";
             // 
@@ -90,7 +92,7 @@
             xtraTabControl1.Location = new Point(2, 23);
             xtraTabControl1.Name = "xtraTabControl1";
             xtraTabControl1.SelectedTabPage = xtraTabPage3;
-            xtraTabControl1.Size = new Size(857, 833);
+            xtraTabControl1.Size = new Size(907, 833);
             xtraTabControl1.TabIndex = 5;
             xtraTabControl1.TabPages.AddRange(new DevExpress.XtraTab.XtraTabPage[] { xtraTabPage1, xtraTabPage2, xtraTabPage3, xtraTabPage4, xtraTabPage5, xtraTabPage6, xtraTabPage7, xtraTabPage8, xtraTabPage9, xtraTabPage10 });
             // 
@@ -98,7 +100,7 @@
             // 
             xtraTabPage3.Controls.Add(numberLinertb3);
             xtraTabPage3.Name = "xtraTabPage3";
-            xtraTabPage3.Size = new Size(855, 808);
+            xtraTabPage3.Size = new Size(905, 808);
             xtraTabPage3.Text = "XML2";
             // 
             // numberLinertb3
@@ -109,14 +111,14 @@
             numberLinertb3.Location = new Point(0, 0);
             numberLinertb3.Margin = new Padding(4, 3, 4, 3);
             numberLinertb3.Name = "numberLinertb3";
-            numberLinertb3.Size = new Size(855, 808);
+            numberLinertb3.Size = new Size(905, 808);
             numberLinertb3.TabIndex = 6;
             // 
             // xtraTabPage1
             // 
             xtraTabPage1.Controls.Add(numberLinertb1);
             xtraTabPage1.Name = "xtraTabPage1";
-            xtraTabPage1.Size = new Size(855, 808);
+            xtraTabPage1.Size = new Size(905, 808);
             xtraTabPage1.Text = "Thông tin";
             // 
             // numberLinertb1
@@ -127,14 +129,14 @@
             numberLinertb1.Location = new Point(0, 0);
             numberLinertb1.Margin = new Padding(4, 3, 4, 3);
             numberLinertb1.Name = "numberLinertb1";
-            numberLinertb1.Size = new Size(855, 808);
+            numberLinertb1.Size = new Size(905, 808);
             numberLinertb1.TabIndex = 6;
             // 
             // xtraTabPage2
             // 
             xtraTabPage2.Controls.Add(numberLinertb2);
             xtraTabPage2.Name = "xtraTabPage2";
-            xtraTabPage2.Size = new Size(855, 808);
+            xtraTabPage2.Size = new Size(905, 808);
             xtraTabPage2.Text = "XML1";
             // 
             // numberLinertb2
@@ -145,14 +147,14 @@
             numberLinertb2.Location = new Point(0, 0);
             numberLinertb2.Margin = new Padding(4, 3, 4, 3);
             numberLinertb2.Name = "numberLinertb2";
-            numberLinertb2.Size = new Size(855, 808);
+            numberLinertb2.Size = new Size(905, 808);
             numberLinertb2.TabIndex = 5;
             // 
             // xtraTabPage4
             // 
             xtraTabPage4.Controls.Add(numberLinertb4);
             xtraTabPage4.Name = "xtraTabPage4";
-            xtraTabPage4.Size = new Size(855, 808);
+            xtraTabPage4.Size = new Size(905, 808);
             xtraTabPage4.Text = "XML3";
             // 
             // numberLinertb4
@@ -163,14 +165,14 @@
             numberLinertb4.Location = new Point(0, 0);
             numberLinertb4.Margin = new Padding(4, 3, 4, 3);
             numberLinertb4.Name = "numberLinertb4";
-            numberLinertb4.Size = new Size(855, 808);
+            numberLinertb4.Size = new Size(905, 808);
             numberLinertb4.TabIndex = 6;
             // 
             // xtraTabPage5
             // 
             xtraTabPage5.Controls.Add(numberLinertb10);
             xtraTabPage5.Name = "xtraTabPage5";
-            xtraTabPage5.Size = new Size(855, 808);
+            xtraTabPage5.Size = new Size(905, 808);
             xtraTabPage5.Text = "XML4";
             // 
             // numberLinertb10
@@ -181,14 +183,14 @@
             numberLinertb10.Location = new Point(0, 0);
             numberLinertb10.Margin = new Padding(4, 3, 4, 3);
             numberLinertb10.Name = "numberLinertb10";
-            numberLinertb10.Size = new Size(855, 808);
+            numberLinertb10.Size = new Size(905, 808);
             numberLinertb10.TabIndex = 6;
             // 
             // xtraTabPage6
             // 
             xtraTabPage6.Controls.Add(numberLinertb5);
             xtraTabPage6.Name = "xtraTabPage6";
-            xtraTabPage6.Size = new Size(855, 808);
+            xtraTabPage6.Size = new Size(905, 808);
             xtraTabPage6.Text = "XML5";
             // 
             // numberLinertb5
@@ -199,14 +201,14 @@
             numberLinertb5.Location = new Point(0, 0);
             numberLinertb5.Margin = new Padding(4, 3, 4, 3);
             numberLinertb5.Name = "numberLinertb5";
-            numberLinertb5.Size = new Size(855, 808);
+            numberLinertb5.Size = new Size(905, 808);
             numberLinertb5.TabIndex = 6;
             // 
             // xtraTabPage7
             // 
             xtraTabPage7.Controls.Add(numberLinertb6);
             xtraTabPage7.Name = "xtraTabPage7";
-            xtraTabPage7.Size = new Size(855, 808);
+            xtraTabPage7.Size = new Size(905, 808);
             xtraTabPage7.Text = "XML7";
             // 
             // numberLinertb6
@@ -217,14 +219,14 @@
             numberLinertb6.Location = new Point(0, 0);
             numberLinertb6.Margin = new Padding(4, 3, 4, 3);
             numberLinertb6.Name = "numberLinertb6";
-            numberLinertb6.Size = new Size(855, 808);
+            numberLinertb6.Size = new Size(905, 808);
             numberLinertb6.TabIndex = 0;
             // 
             // xtraTabPage8
             // 
             xtraTabPage8.Controls.Add(numberLinertb8);
             xtraTabPage8.Name = "xtraTabPage8";
-            xtraTabPage8.Size = new Size(855, 808);
+            xtraTabPage8.Size = new Size(905, 808);
             xtraTabPage8.Text = "XML11";
             // 
             // numberLinertb8
@@ -235,14 +237,14 @@
             numberLinertb8.Location = new Point(0, 0);
             numberLinertb8.Margin = new Padding(4, 3, 4, 3);
             numberLinertb8.Name = "numberLinertb8";
-            numberLinertb8.Size = new Size(855, 808);
+            numberLinertb8.Size = new Size(905, 808);
             numberLinertb8.TabIndex = 6;
             // 
             // xtraTabPage9
             // 
             xtraTabPage9.Controls.Add(numberLinertb7);
             xtraTabPage9.Name = "xtraTabPage9";
-            xtraTabPage9.Size = new Size(855, 808);
+            xtraTabPage9.Size = new Size(905, 808);
             xtraTabPage9.Text = "XML13";
             // 
             // numberLinertb7
@@ -253,14 +255,14 @@
             numberLinertb7.Location = new Point(0, 0);
             numberLinertb7.Margin = new Padding(4, 3, 4, 3);
             numberLinertb7.Name = "numberLinertb7";
-            numberLinertb7.Size = new Size(855, 808);
+            numberLinertb7.Size = new Size(905, 808);
             numberLinertb7.TabIndex = 6;
             // 
             // xtraTabPage10
             // 
             xtraTabPage10.Controls.Add(numberLinertb9);
             xtraTabPage10.Name = "xtraTabPage10";
-            xtraTabPage10.Size = new Size(855, 808);
+            xtraTabPage10.Size = new Size(905, 808);
             xtraTabPage10.Text = "XML14";
             // 
             // numberLinertb9
@@ -271,15 +273,15 @@
             numberLinertb9.Location = new Point(0, 0);
             numberLinertb9.Margin = new Padding(4, 3, 4, 3);
             numberLinertb9.Name = "numberLinertb9";
-            numberLinertb9.Size = new Size(855, 808);
+            numberLinertb9.Size = new Size(905, 808);
             numberLinertb9.TabIndex = 6;
             // 
             // groupControl2
             // 
             groupControl2.Controls.Add(btnUpdate);
-            groupControl2.Location = new Point(1066, 977);
+            groupControl2.Location = new Point(1013, 977);
             groupControl2.Name = "groupControl2";
-            groupControl2.Size = new Size(858, 204);
+            groupControl2.Size = new Size(911, 204);
             groupControl2.TabIndex = 0;
             groupControl2.Text = "Tính Năng";
             // 
@@ -295,18 +297,16 @@
             // 
             // btnChooseFile
             // 
-            btnChooseFile.Location = new Point(511, 12);
+            btnChooseFile.Location = new Point(502, 12);
             btnChooseFile.Name = "btnChooseFile";
-            btnChooseFile.Size = new Size(75, 23);
             btnChooseFile.TabIndex = 1;
             btnChooseFile.Text = "Chọn File";
             btnChooseFile.Click += btnChooseFile_Click;
             // 
             // btnStart
             // 
-            btnStart.Location = new Point(611, 12);
+            btnStart.Location = new Point(606, 12);
             btnStart.Name = "btnStart";
-            btnStart.Size = new Size(75, 23);
             btnStart.TabIndex = 1;
             btnStart.Text = "Bắt đầu";
             btnStart.Click += btnStart_Click;
@@ -319,7 +319,6 @@
             label1.Size = new Size(69, 15);
             label1.TabIndex = 4;
             label1.Text = "Đường dẫn:";
-            label1.Click += label1_Click;
             // 
             // txtFilePath
             // 
@@ -327,12 +326,22 @@
             txtFilePath.Name = "txtFilePath";
             txtFilePath.Size = new Size(368, 23);
             txtFilePath.TabIndex = 5;
+            txtFilePath.TextChanged += txtFilePath_TextChanged;
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Location = new Point(12, 114);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.Size = new Size(975, 854);
+            dataGridView1.TabIndex = 6;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1924, 1181);
+            Controls.Add(dataGridView1);
             Controls.Add(txtFilePath);
             Controls.Add(label1);
             Controls.Add(btnStart);
@@ -341,6 +350,7 @@
             Controls.Add(groupControl1);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)groupControl1).EndInit();
             groupControl1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)xtraTabControl1).EndInit();
@@ -357,6 +367,7 @@
             xtraTabPage10.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)groupControl2).EndInit();
             groupControl2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -391,5 +402,6 @@
         private BoLocXMLv2.UserControls.NumberLineRTB numberLinertb10;
         private DevExpress.XtraEditors.SimpleButton btnUpdate;
         private BoLocXMLv2.UserControls.NumberLineRTB numberLinertb1;
+        private DataGridView dataGridView1;
     }
 }
